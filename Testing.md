@@ -15,5 +15,5 @@ JUNIT will work out of the bag as it already has its dependency set in the pom.x
 ## How to run
 
 To run the test you must use the glassfish-remote-3.1 profile:
-``` mvn test -Pglassfish-remote-3.1 ```
+* ``` mvn test -Pglassfish-remote-3.1 ```
 
