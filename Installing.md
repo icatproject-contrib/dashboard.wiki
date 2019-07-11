@@ -1,0 +1,1 @@
+Dashboard installation instructions are here: https://repo.icatproject.org/site/dashboard/1.0.0-SNAPSHOT/installation.html
