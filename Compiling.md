@@ -1,6 +1,6 @@
 These instructions describe how to build the Dashboard from source.
 
-The Dashboard is an AngularJS application so it requires Node.js, releases can be found here: https://nodejs.org/en/. I used version 6.4.1. Then install Bower and Grunt:
+The Dashboard is an AngularJS application so it requires Node.js, releases can be found here: https://nodejs.org/en/. I used npm version 6.4.1. Then install Bower and Grunt:
 
 ```
 npm install -g bower
